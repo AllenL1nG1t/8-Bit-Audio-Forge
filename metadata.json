@@ -1,0 +1,5 @@
+{
+  "name": "8-Bit Audio Forge",
+  "description": "Convert MP3 files into retro 8-bit style music with customizable bitcrushing and downsampling.",
+  "requestFramePermissions": []
+}
